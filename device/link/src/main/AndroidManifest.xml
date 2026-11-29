@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      BLUETOOTH_SCAN is deliberately absent. CompanionDeviceManager association
+      has the system scan on our behalf and hand back a chosen device, so the
+      app never needs its own scanner or the permission that goes with it. That
+      is a smaller permission surface than the diagnostic probe requires.
+    -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" android:usesPermissionFlags="neverForLocation" />
+    <uses-feature android:name="android.software.companion_device_setup" android:required="true" />
+
+    <uses-permission android:name="android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND" />
+    <uses-permission
+        android:name="android.permission.REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND" />
+    <uses-permission
+        android:name="android.permission.REQUEST_COMPANION_PROFILE_GLASSES"
+        android:minSdkVersion="34" />
+
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!--
+      These sit with the service rather than with :device:audio, which is what
+      actually opens AudioRecord. The platform ties a foreground service type to
+      permissions declared in the same manifest as the <service>, so declaring
+      the microphone type here without them is rejected outright.
+    -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application>
+        <!--
+          Type is connectedDevice while the link is merely held, and is promoted
+          to include microphone only while capture is actually running. Android
+          14 requires the type be declared and justified, and 15+ treats
+          microphone as while-in-use, so declaring it permanently would be both
+          wrong and a likely policy problem.
+
+        -->
+        <service
+            android:name=".service.Cy01LinkService"
+            android:exported="false"
+            android:foregroundServiceType="connectedDevice|microphone" />
+    </application>
+
+</manifest>

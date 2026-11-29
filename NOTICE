@@ -1,0 +1,36 @@
+QuietFrames
+Copyright 2026 the QuietFrames contributors
+
+QuietFrames source is made available under the Apache License, Version 2.0.
+See LICENSE.
+
+The Gradle wrapper is distributed under the Apache License, Version 2.0.
+The POSIX launcher is copyright © 2015 the original authors. The wrapper
+JAR contains the upstream license at META-INF/LICENSE.
+
+The wrapper downloads the Gradle 9.1.0 distribution separately. Its
+upstream NOTICE credits software developed by The Apache Software
+Foundation (http://www.apache.org/) and lists Groovy, SLF4J, JUnit, JCIFS
+and HttpClient. The distribution carries its own NOTICE and LICENSE files.
+https://docs.gradle.org/9.1.0/userguide/gradle_wrapper.html
+
+The offline speech benchmark reports results from an adapted subset of the
+Google Research FLEURS English (US) test split, licensed CC BY 4.0. The
+benchmark filtered the subset and processed the audio to simulate Bluetooth
+SCO.
+https://huggingface.co/datasets/google/fleurs
+https://creativecommons.org/licenses/by/4.0/
+
+Optional Parakeet TDT-CTC 110M weights are copyright NVIDIA, licensed
+CC BY 4.0. The model download referenced by the project was converted
+to ONNX and quantized by sherpa-onnx. sherpa-onnx is copyright its
+contributors and licensed under the Apache License, Version 2.0.
+https://huggingface.co/nvidia/parakeet-tdt_ctc-110m
+https://github.com/k2-fsa/sherpa-onnx
+
+The Code of Conduct is Contributor Covenant 2.1 by its contributors,
+licensed CC BY 4.0.
+https://www.contributor-covenant.org/version/2/1/code_of_conduct/
+
+Other dependencies, native runtimes, models and their applicable terms
+are identified in THIRD_PARTY_NOTICES.md.

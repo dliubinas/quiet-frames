@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      Scoped cleartext traffic:
+      Cleartext HTTP is strictly blocked by default on Android 9+.
+      The glasses run an unauthenticated cleartext HTTP server on their Wi-Fi Direct / P2P IP.
+      Instead of globally enabling cleartext traffic on the application (which cannot be clawed back),
+      we scope permitted cleartext hosts to exact addresses, not subnets.
+      The adapter additionally requires the acquired P2P interface index, source address
+      and peer, and refuses connect if kernel interface binding fails.
+    -->
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Android Wi-Fi Direct default subnet group-owner address -->
+        <domain includeSubdomains="false">192.168.49.1</domain>
+    </domain-config>
+</network-security-config>

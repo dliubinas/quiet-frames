@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Exported diagnostic logs only. Nothing else in the app is shareable. -->
+    <cache-path name="logs" path="logs/" />
+</paths>

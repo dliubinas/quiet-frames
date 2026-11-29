@@ -1,0 +1,43 @@
+{"v":1,"kind":"meta","sessionId":"fixture-microphone-burst-start-to-stop","startedAt":"2000-01-01T00:00:00Z","device":{"name":"CY 01_0000","fw":"DEMO_FW_1.00.00_00000"},"phone":{"model":"Test Phone","sdk":33},"app":"fixture-generator","mtu":517,"provenance":"SYNTHETIC","provenanceDetail":"generated stand-in for a recorded session"}
+{"t":0,"kind":"notify","char":"de5bf729","hex":"BC 73 02 00 C0 80 03 01"}
+{"t":195,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 3F 4A 4B 41 14 01 12 05 9D 7C 16 07 6C 7C 85 83 89 80 51 B9 0C 94 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":223,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 E4 47 4B 41 0A 0C 06 9E A6 70 26 A2 EA E9 42 30 3F 06 33 6C D2 66 E6 23 B1 F9 33 E8 C6 E1 E8 60 00 00 00 00 00 00 00 00 00 00"}
+{"t":225,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 BC 59 4B 41 0B 0B 6C DD ED 0D 4A 8D 47 E0 51 8F 58 84 9B F2 5F 3B C1 16 32 C5 C8 90 14 01 B0 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":255,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 C8 56 4B 41 0A 0B 6C DD ED 0D 4A AA 54 BC C3 0F 9F 32 F0 1C C6 30 E2 3B AF CD F5 37 81 D4 71 32 00 00 00 00 00 00 00 00 00 00"}
+{"t":283,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 17 90 4B 41 0B 0B 6C DD ED 0D 4A AB E5 0A 22 D7 5D 2C 46 D7 0B E0 4B 2B 90 03 47 12 B1 F8 C0 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":314,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 6F 00 4B 41 0C 0B 6C DD ED 0D 4A 53 67 CA E3 FC 38 6D 82 93 73 72 12 9D 40 9A 7E 98 DE 7C 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":316,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 A8 B5 4B 41 0B 0B 6C DD ED 0D 4A 51 EB CC F8 10 5D B6 11 BE A4 25 EC 01 97 63 BC 36 23 4C 54 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":318,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 AB 6A 4B 41 09 0B 6C DD ED 0D 4A 70 FB 96 9B B6 84 C5 8E F3 C5 57 27 5C D1 6D CA 0C 7D 19 39 BE 80 00 00 00 00 00 00 00 00 00"}
+{"t":375,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 5B D9 4B 41 09 0B 6C DD ED 0D 4A AC 6D 57 40 E2 92 23 84 5C 46 EE EA 1C 68 CD E1 D4 5A DE 57 44 30 00 00 00 00 00 00 00 00 00"}
+{"t":377,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 28 93 4B 41 09 0B 6C DD ED 0D 4A AC 5B B6 4A 81 F8 8B B9 04 79 46 2A F2 D8 37 B9 84 B2 22 EB B9 96 00 00 00 00 00 00 00 00 00"}
+{"t":403,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 8A 1A 4B 41 09 0B 6C DD ED 0D 4A 53 61 9B A5 00 CB A6 49 63 12 89 FE E1 91 AB 0C B6 C4 2D 1E 17 A4 00 00 00 00 00 00 00 00 00"}
+{"t":405,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 EB 97 4B 41 0A 0B 6C DD ED 0D 4A 52 39 6B F3 E6 8C A8 84 49 CF 5B B0 E7 51 36 69 13 BE F2 06 70 00 00 00 00 00 00 00 00 00 00"}
+{"t":433,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 7E B0 4B 41 0B 0B 6C DD ED 0D 4A 70 FB 94 1E F0 6E 91 CB AE 6D A1 B2 4A 40 B5 09 74 CB BA 80 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":463,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 AC F9 4B 41 0A 0B 6C DD ED 0D 4A 53 80 B5 39 6E 69 44 E4 BC 1D F9 BF B2 ED F9 80 C2 6C E1 0B 4C 00 00 00 00 00 00 00 00 00 00"}
+{"t":465,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 91 08 4B 41 0A 0B 6C DD ED 0D 4A 53 BC 2F 16 0D CF 72 BE 7A 3F 3B 5C 5F 98 C1 32 86 57 33 58 80 00 00 00 00 00 00 00 00 00 00"}
+{"t":495,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 BF 9A 4B 41 0A 0B 6C DD ED 0D 4A 54 23 1C 52 23 9D CC 2C C6 7D F9 62 7E 01 D5 13 CA CE 1C 31 60 00 00 00 00 00 00 00 00 00 00"}
+{"t":523,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 53 E2 4B 41 0D 0B 6C DD ED 0D 4A 53 74 A4 DE 47 5F 15 61 92 16 F2 A2 E8 BE 32 F3 98 F2 00 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":526,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 A4 5D 4B 41 08 0B 6C DD ED 0D 4A 71 03 8F 5C 44 D7 1F DE 5A 1E 63 17 F6 A5 1A C2 77 28 E2 3A 00 79 E6 00 00 00 00 00 00 00 00"}
+{"t":553,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 AE EC 4B 41 0B 0B 6C DD ED 0D 4A 56 49 89 41 C3 B8 2C 7E A7 5B 22 FA AA 2B C3 C2 DA BC A8 C4 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":555,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 4B 41 4B 41 09 0B 6C DD ED 0D 4A 8B FF 12 88 B8 D9 DC 91 36 30 CA 3A 7C 25 70 17 52 28 ED 36 FD 40 00 00 00 00 00 00 00 00 00"}
+{"t":583,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 68 3C 4B 41 0A 0B 6C DD ED 0D 4A 54 17 60 BB 7F 91 12 4A 5A D7 83 8F 4C B3 D4 94 85 0E 5D 18 44 00 00 00 00 00 00 00 00 00 00"}
+{"t":617,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 34 DD 4B 41 0A 0B 6C DD ED 0D 4A AA 3C 6B C4 1C EC 2E ED 39 AC 1C B7 5B 12 37 7D 95 9A 93 A3 80 00 00 00 00 00 00 00 00 00 00"}
+{"t":643,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 5E 91 4B 41 0B 0B 6C DD ED 0D 4A 71 03 5D 65 22 E7 C0 01 F2 5B 6C BF 9F 15 E7 34 7A 4C F9 80 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":645,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 EE 32 4B 41 0A 0B 6C DD ED 0D 4A 55 41 AA E0 7E 90 67 A0 EE 74 C3 8E 25 6B B2 3E 69 64 01 08 C0 00 00 00 00 00 00 00 00 00 00"}
+{"t":673,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 17 90 4B 41 0B 0B 6C DD ED 0D 4A AB E5 0A 22 D7 5D 2C 46 D7 0B E0 4B 2B 90 03 47 12 B1 F8 C0 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":704,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 BC 24 4B 41 08 0B 6C DD ED 0D 4A 58 F3 07 CE E1 08 E1 DA 96 08 B2 E8 5B 30 7E AD D4 BB CB 92 5A F6 58 00 00 00 00 00 00 00 00"}
+{"t":706,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 96 6C 4B 41 0A 0B 6C DD ED 0D 4A 52 6E A9 E4 C4 A5 50 03 21 E7 C5 C4 B1 91 BA C2 F5 47 BD E8 F0 00 00 00 00 00 00 00 00 00 00"}
+{"t":736,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 59 19 4B 41 0B 0B 6C DD ED 0D 4A 73 10 79 3F B4 E6 4D 7A A3 D8 1D 8B 14 81 4C 46 54 A6 47 EF 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":763,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 DF 82 4B 41 08 0B 6C DD ED 0D 4A 59 F0 2B B4 9E 8F A1 9E 83 B0 1E 50 E1 75 65 CA 91 9A C0 ED 7D D7 C8 00 00 00 00 00 00 00 00"}
+{"t":765,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 5C 36 4B 41 08 0B 6C DD ED 0D 4A B1 03 D2 49 EC 6A FA 50 02 4D B8 6C D3 43 14 79 16 63 E2 33 D9 23 80 00 00 00 00 00 00 00 00"}
+{"t":793,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 D8 50 4B 41 0A 0B 6C DD ED 0D 4A 53 0A 99 89 76 DB A6 EF F9 72 D6 E5 21 31 38 EC 00 EC A0 0F 3F 00 00 00 00 00 00 00 00 00 00"}
+{"t":795,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 9E 71 4B 41 0C 0B 6C DD ED 0D 4A 53 72 93 4F F6 A7 32 C3 F8 7B 01 9C FC 54 A9 7C B2 5B 36 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":854,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 B0 C0 4B 41 0B 0B 6C DD ED 0D 4A 71 01 B3 83 F5 6F 06 24 8A D2 E4 C1 02 49 4E 5C CF 8F 47 B0 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":856,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 D9 A8 4B 41 09 0B 6C DD ED 0D 4A 55 B2 C3 9E 7F AD 09 C4 D0 C7 FD 28 26 A6 16 E7 1B 1F 79 35 C4 58 00 00 00 00 00 00 00 00 00"}
+{"t":883,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 A9 03 4B 41 09 0B 6C DD ED 0D 4A 55 50 AF 45 C2 72 9D 65 C0 ED E7 9E 11 30 4D 7A 97 B0 C9 C9 84 90 00 00 00 00 00 00 00 00 00"}
+{"t":885,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 6E 49 4B 41 0B 0B 6C DD ED 0D 4A 53 0A 98 E6 4B 8F 8D DF DC A3 92 23 5B 5F A9 FD 48 A4 67 86 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":915,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 94 A2 4B 41 0A 0B 6C DD ED 0D 4A 52 6E AA 28 28 EE 84 12 5D DB FC 33 51 82 37 39 5D D3 DE 38 98 00 00 00 00 00 00 00 00 00 00"}
+{"t":943,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 7E FE 4B 41 0C 0B 6C DD ED 0D 4A 70 18 EB 55 B0 66 83 E1 1B EE 5F D0 0E F4 BB FB FE 27 0A 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":945,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 66 9A 4B 41 08 0B 6C DD ED 0D 4A 59 09 21 60 1D 93 72 AE C8 9F D9 1B D8 6C F8 E5 93 CE 62 3A CA 80 50 00 00 00 00 00 00 00 00"}
+{"t":973,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 17 90 4B 41 0B 0B 6C DD ED 0D 4A AB E5 0A 22 D7 5D 2C 46 D7 0B E0 4B 2B 90 03 47 12 B1 F8 C0 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":11925,"kind":"notify","char":"de5bf729","hex":"BC 73 02 00 C6 D0 0A 01"}

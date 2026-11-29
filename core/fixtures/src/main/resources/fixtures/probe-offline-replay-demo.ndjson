@@ -1,0 +1,10 @@
+{"v":1,"kind":"meta","sessionId":"fixture-probe-offline-replay-demo","startedAt":"2000-01-01T00:00:00Z","device":{"name":"CY 01_0000","fw":"DEMO_FW_1.00.00_00000"},"phone":{"model":"Test Phone","sdk":33},"app":"fixture-generator","mtu":517,"provenance":"SYNTHETIC","provenanceDetail":"generated stand-in for a recorded session"}
+{"t":0,"kind":"note","text":"Generated samples for the probe's offline replay"}
+{"t":10,"kind":"notify","char":"de5bf729","hex":"BC 73 03 00 74 A1 05 32 00"}
+{"t":50,"kind":"notify","char":"de5bf729","hex":"BC 73 08 00 0F C7 01 02 00 01 00 01 00 01"}
+{"t":100,"kind":"notify","char":"de5bf729","hex":"BC 73 0E 00 7B 4C 12 01 00 10 0B 02 00 0F 0F 03 00 10 0A 03"}
+{"t":140,"kind":"notify","char":"de5bf729","hex":"BC 73 02 00 06 9B 0B 24"}
+{"t":190,"kind":"notify","char":"de5bf729","hex":"BC 73 05 00 6C A3 02 00 0F 02 00"}
+{"t":240,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 3F 4A 4B 41 14 01 12 05 9D 7C 16 07 6C 7C 85 83 89 80 51 B9 0C 94 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":280,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 E4 47 4B 41 0A 0C 06 9E A6 70 26 A2 EA E9 42 30 3F 06 33 6C D2 66 E6 23 B1 F9 33 E8 C6 E1 E8 60 00 00 00 00 00 00 00 00 00 00"}
+{"t":330,"kind":"notify","char":"de5bf729","hex":"BC 73 02 00 C1 80 03 01"}

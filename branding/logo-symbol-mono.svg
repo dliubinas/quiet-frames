@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="QuietFrames Twin Viewfinder symbol (monochrome)">
+  <!-- Single-ink foreground for Android 13+ themed icons -->
+  <path d="M 27 49.5 V 46.5 A 5.5 5.5 0 0 1 32.5 41 H 43.5 A 5.5 5.5 0 0 1 49 46.5 V 61.5 A 5.5 5.5 0 0 1 43.5 67 H 32.5 A 5.5 5.5 0 0 1 27 61.5 V 58.5"
+        fill="none" stroke="#000000" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 81 49.5 V 46.5 A 5.5 5.5 0 0 0 75.5 41 H 64.5 A 5.5 5.5 0 0 0 59 46.5 V 61.5 A 5.5 5.5 0 0 0 64.5 67 H 75.5 A 5.5 5.5 0 0 0 81 61.5 V 58.5"
+        fill="none" stroke="#000000" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 49 51 Q 54 46.5 59 51"
+        fill="none" stroke="#000000" stroke-width="4.4" stroke-linecap="round"/>
+  <circle cx="70" cy="54" r="3.6" fill="#000000"/>
+</svg>

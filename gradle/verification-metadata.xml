@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<verification-metadata xmlns="https://schema.gradle.org/dependency-verification">
+    <configuration>
+        <verify-metadata>false</verify-metadata>
+        <verify-signatures>false</verify-signatures>
+        <trusted-artifacts>
+            <!-- Preserve the existing dependency policy; pin the newly introduced native AAR. -->
+            <trust group="^(?!com\.k2fsa\.sherpa$).*" regex="true" reason="Checksums are pinned for sherpa-onnx. Other existing dependency groups are trusted."/>
+        </trusted-artifacts>
+    </configuration>
+    <components>
+        <component group="com.k2fsa.sherpa" name="sherpa-onnx" version="1.13.8">
+            <artifact name="sherpa-onnx-1.13.8.aar">
+                <sha256 value="633c24321e06b1fe79feafa03ea16cbc0f8a286641e2da3559bac91bdb13bd96"/>
+            </artifact>
+        </component>
+    </components>
+</verification-metadata>

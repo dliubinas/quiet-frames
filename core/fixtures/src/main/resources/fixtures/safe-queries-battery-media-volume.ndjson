@@ -1,0 +1,8 @@
+{"v":1,"kind":"meta","sessionId":"fixture-safe-queries-battery-media-volume","startedAt":"2000-01-01T00:00:00Z","device":{"name":"CY 01_0000","fw":"DEMO_FW_1.00.00_00000"},"phone":{"model":"Test Phone","sdk":33},"app":"fixture-generator","mtu":517,"provenance":"SYNTHETIC","provenanceDetail":"generated stand-in for a recorded session"}
+{"t":0,"kind":"gatt","event":"connectionStateChange","status":0,"state":2}
+{"t":0,"kind":"write","char":"de5bf72a","hex":"BC 42 02 00 01 B0 00 00","name":"battery","risk":"READ_ONLY"}
+{"t":15,"kind":"notify","char":"de5bf729","hex":"BC 73 03 00 74 A1 05 32 00"}
+{"t":1000,"kind":"write","char":"de5bf72a","hex":"BC 41 02 00 01 13 02 04","name":"media counts","risk":"READ_ONLY"}
+{"t":1020,"kind":"notify","char":"de5bf729","hex":"BC 73 08 00 0F C7 01 02 00 01 00 01 00 01"}
+{"t":2000,"kind":"write","char":"de5bf72a","hex":"BC 51 01 00 7E 80 01","name":"volume","risk":"READ_ONLY"}
+{"t":2015,"kind":"notify","char":"de5bf729","hex":"BC 73 0E 00 7B 4C 12 01 00 10 0B 02 00 0F 0F 03 00 10 0A 03"}

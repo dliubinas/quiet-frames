@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colours and typography come from the Compose Material 3 theme; this is
+         only the launch/window theme the manifest needs. -->
+    <style name="Theme.Cy01Companion" parent="android:Theme.Material.NoActionBar" />
+</resources>

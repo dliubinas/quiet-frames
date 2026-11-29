@@ -1,0 +1,37 @@
+name: Offline Android checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  offline-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-java@b6effb05e454b25005698d916606bdc6ffcbf961 # v5.7.0
+        with:
+          distribution: temurin
+          # setup-java compares the full build metadata from Adoptium for exact pins.
+          java-version: '21.0.13+9.0.LTS'
+          cache: gradle
+
+      - name: Run offline gate
+        run: ./gradlew test lintDebug :app:assembleDebug :app:assembleRelease
+
+      - name: Upload test and lint reports
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: offline-gate-reports
+          path: |
+            **/build/reports/tests/
+            **/build/test-results/**/TEST-*.xml
+            **/build/reports/lint-results-debug.*

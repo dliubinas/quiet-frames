@@ -1,0 +1,8 @@
+{"v":1,"kind":"meta","sessionId":"fixture-top-button-single-press-mic-start","startedAt":"2000-01-01T00:00:00Z","device":{"name":"CY 01_0000","fw":"DEMO_FW_1.00.00_00000"},"phone":{"model":"Test Phone","sdk":33},"app":"fixture-generator","mtu":517,"provenance":"SYNTHETIC","provenanceDetail":"generated stand-in for a recorded session"}
+{"t":0,"kind":"note","text":"pressed top button once"}
+{"t":0,"kind":"notify","char":"de5bf729","hex":"BC 73 02 00 C0 80 03 01"}
+{"t":226,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 3F 4A 4B 41 14 01 12 05 9D 7C 16 07 6C 7C 85 83 89 80 51 B9 0C 94 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":266,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 E4 47 4B 41 0A 0C 06 9E A6 70 26 A2 EA E9 42 30 3F 06 33 6C D2 66 E6 23 B1 F9 33 E8 C6 E1 E8 60 00 00 00 00 00 00 00 00 00 00"}
+{"t":306,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 BC 59 4B 41 0B 0B 6C DD ED 0D 4A 8D 47 E0 51 8F 58 84 9B F2 5F 3B C1 16 32 C5 C8 90 14 01 B0 00 00 00 00 00 00 00 00 00 00 00"}
+{"t":346,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 C8 56 4B 41 0A 0B 6C DD ED 0D 4A AA 54 BC C3 0F 9F 32 F0 1C C6 30 E2 3B AF CD F5 37 81 D4 71 32 00 00 00 00 00 00 00 00 00 00"}
+{"t":386,"kind":"notify","char":"de5bf729","hex":"BC 59 28 00 17 90 4B 41 0B 0B 6C DD ED 0D 4A AB E5 0A 22 D7 5D 2C 46 D7 0B E0 4B 2B 90 03 47 12 B1 F8 C0 00 00 00 00 00 00 00 00 00 00 00"}

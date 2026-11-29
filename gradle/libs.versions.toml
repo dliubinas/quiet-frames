@@ -1,0 +1,99 @@
+# Single source of version truth for every module.
+#
+# Kotlin is pinned to the 2.3 line deliberately: KSP has no 2.4.x release, and
+# Hilt requires KSP. Moving Kotlin to 2.4.x would strand the DI path.
+[versions]
+agp = "9.0.1"
+kotlin = "2.3.21"
+ksp = "2.3.11"
+hilt = "2.60.1"
+coroutines = "1.11.0"
+composeBom = "2026.06.01"
+activityCompose = "1.13.0"
+lifecycle = "2.10.0"
+junit = "4.13.2"
+androidxTestRunner = "1.6.2"
+androidxTestExtJunit = "1.2.1"
+room = "2.8.4"
+datastore = "1.2.1"
+securityCrypto = "1.1.0"
+vosk = "0.3.75"
+sqlcipher = "4.5.4"
+sqliteBundled = "2.7.0"
+robolectric = "4.16.1"
+navigationCompose = "2.9.7"
+androidxCore = "1.17.0"
+androidxAnnotation = "1.10.0"
+# 5.5.0's Android AAR requires compileSdk 37; keep SDK 36 compatibility checks enabled.
+okhttp = "5.3.2"
+serializationJson = "1.11.0"
+# Pure-Java Opus port, BSD-3-Clause. Pinned: it is a third-party republish of
+# lostromb/concentus. The library coordinate below identifies the exact republish.
+concentus = "1.0.2"
+# The optional on-phone benchmark uses the same SDK version as the Python benchmark.
+moonshineVoice = "0.1.5"
+minSdk = "31"
+compileSdk = "36"
+
+[libraries]
+junit = { module = "junit:junit", version.ref = "junit" }
+# The instrumented runner can check SO_BINDTOIFINDEX on the
+# real OEM stack, which no JVM or Robolectric test can do.
+androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidxTestRunner" }
+androidx-test-ext-junit = { module = "androidx.test.ext:junit", version.ref = "androidxTestExtJunit" }
+room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+room-ktx = { module = "androidx.room:room-ktx", version.ref = "room" }
+room-testing = { module = "androidx.room:room-testing", version.ref = "room" }
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+androidx-security-crypto = { module = "androidx.security:security-crypto", version.ref = "securityCrypto" }
+vosk-android = { module = "com.alphacephei:vosk-android", version.ref = "vosk" }
+concentus = { module = "io.github.jaredmdobson:concentus", version.ref = "concentus" }
+moonshine-voice = { module = "ai.moonshine:moonshine-voice", version.ref = "moonshineVoice" }
+# SQLCipher's AndroidX-compatible SupportFactory: the production encrypted-database
+# path. Ships a real Android native library, so it must never be loaded from a
+# host-JVM unit test -- see Cy01DatabaseFactory.
+sqlcipher-android = { module = "net.zetetic:android-database-sqlcipher", version.ref = "sqlcipher" }
+# JVM-native SQLite, so Room DAO tests can assert real query behaviour (FTS4
+# MATCH included) in a plain local unit test with no Context and no Robolectric.
+androidx-sqlite-bundled = { module = "androidx.sqlite:sqlite-bundled", version.ref = "sqliteBundled" }
+# Room DAO tests need a Context. Robolectric supplies one on the host JVM so
+# these stay local unit tests rather than instrumented ones.
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+compose-ui-tooling = { module = "androidx.compose.ui:ui-tooling" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+# Compose UI tests use Robolectric to exercise rendered semantics on the host JVM.
+compose-ui-test-junit4 = { module = "androidx.compose.ui:ui-test-junit4" }
+# The bottom navigation bar's icons. material3 no longer pulls icons-core in
+# transitively, and icons-extended (which has Mic etc.) is a multi-megabyte AAR
+# for one glyph — the core set is enough for three tabs.
+compose-material-icons-core = { module = "androidx.compose.material:material-icons-core" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+androidx-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+androidx-lifecycle-viewmodel-ktx = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycle" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigationCompose" }
+# FileProvider only -- the probe exports its log as a file rather than an
+# Intent extra, which a 256 KB buffer would not survive.
+androidx-core = { module = "androidx.core:core", version.ref = "androidxCore" }
+# @RequiresPermission, so the RECORD_AUDIO requirement propagates to callers
+# rather than being suppressed at the call site.
+androidx-annotation = { module = "androidx.annotation:annotation", version.ref = "androidxAnnotation" }
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+okhttp-mockwebserver = { module = "com.squareup.okhttp3:mockwebserver", version.ref = "okhttp" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "serializationJson" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }

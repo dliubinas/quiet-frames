@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      Feature permissions live with the module whose code needs them:
+      BLUETOOTH_CONNECT, the foreground-service types, RECORD_AUDIO and the
+      Wi-Fi Direct permissions are declared in device/link's manifest, beside
+      the service and transport that use them, rather than up front here.
+      BLUETOOTH_SCAN is deliberately absent: CompanionDeviceManager
+      association (package B3) has the system scan on our behalf, which removes
+      the need for it entirely. This manifest declares only what :app itself
+      uses.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".Cy01Application"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Cy01Companion">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.Cy01Companion">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

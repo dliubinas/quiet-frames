@@ -1,0 +1,44 @@
+# Research scratch space and downloaded upstream archives
+.research-tmp/
+.tmp-*/
+.tmp-*.zip
+*-main.zip
+
+# Seller SDK archives and their extracted contents are proprietary.
+# Keep them out of Git and do not redistribute them.
+vendor-sdk/
+HeyCyan_Android_SDK_*.zip
+heycyan-sdk-*.zip
+
+# Android / Gradle generated files
+**/.gradle/
+**/.kotlin/
+**/build/
+**/local.properties
+**/.idea/
+*.iml
+
+# Signing credentials and local secrets
+*.jks
+*.keystore
+keystore.properties
+*.env
+.env.*
+
+# Python bytecode caches (tools/bluetooth tests create these)
+__pycache__/
+
+# Runtime diagnostic output
+*.log
+# Whole device-session captures: logcat transcripts and raw NDJSON traces.
+# Curated fixtures are committed under core/fixtures/src/main/resources/fixtures/
+# instead; raw sessions stay local.
+captures/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Third-party sherpa-onnx AARs fetched for the optional on-phone benchmark.
+tools/asr-bench-android/libs/
